@@ -1,0 +1,74 @@
+{
+  "brand": {
+    "name": "VertexSaaS",
+    "tagline": "The ultimate platform for modern businesses",
+    "description": "VertexSaaS is the ultimate platform for modern businesses. This template is designed to be easily customizable for different brands."
+  },
+  "assets": {
+    "logo": null,
+    "favicon": null
+  },
+  "colors": {
+    "primary": "#3b82f6",
+    "secondary": "#8b5cf6"
+  },
+  "strings": {
+    "companyName": [
+      "VertexSaaS"
+    ]
+  },
+  "env": {
+    "required": [],
+    "optional": []
+  },
+  "targets": [
+    {
+      "path": "app/globals.css",
+      "type": "text",
+      "replacements": [
+        {
+          "find": "#3b82f6",
+          "replace": "{{BRAND_PRIMARY_COLOR}}",
+          "description": "Main brand color"
+        },
+        {
+          "find": "#8b5cf6",
+          "replace": "{{BRAND_SECONDARY_COLOR}}",
+          "description": "Secondary brand color"
+        }
+      ]
+    },
+    {
+      "path": "README.md",
+      "type": "text",
+      "replacements": [
+        {
+          "find": "VertexSaaS",
+          "replace": "{{BRAND_NAME}}",
+          "description": "Company name in README"
+        }
+      ]
+    },
+    {
+      "path": "package.json",
+      "type": "text",
+      "replacements": [
+        {
+          "find": "vertex-saas-template",
+          "replace": "{{REPO_NAME}}",
+          "description": "Package name"
+        },
+        {
+          "find": "VertexSaaS - A brandable SaaS landing page template",
+          "replace": "{{BRAND_NAME}} - {{BRAND_DESCRIPTION}}",
+          "description": "Package description"
+        },
+        {
+          "find": "VertexSaaS Team",
+          "replace": "{{BRAND_NAME}} Team",
+          "description": "Package author"
+        }
+      ]
+    }
+  ]
+}
