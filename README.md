@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# VertexSaaS Template
 
-## Getting Started
+A modern, brandable SaaS landing page built with Next.js 16 and Tailwind CSS v4.
 
-First, run the development server:
+## About VertexSaaS
+
+VertexSaaS is the ultimate platform for modern businesses. This template is designed to be easily customizable for different brands.
+
+## Features
+
+- **Lightning Fast**: Built on Next.js 16 with Turbopack
+- **Fully Responsive**: Mobile-first design
+- **Easy to Customize**: Brand colors, logos, and content are easily configurable
+- **Modern Stack**: Next.js, TypeScript, Tailwind CSS v4
+
+## Quick Start
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to see VertexSaaS in action.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Customization
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Brand Colors
 
-## Learn More
+Edit `app/globals.css`:
 
-To learn more about Next.js, take a look at the following resources:
+```css
+:root {
+  --brand-primary: #3b82f6;  /* Main brand color */
+  --brand-secondary: #8b5cf6; /* Secondary brand color */
+}
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Company Name
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Search and replace "VertexSaaS" throughout the codebase with your company name.
 
-## Deploy on Vercel
+### Logo
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Replace the logo placeholder in the navbar and footer with your company logo.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Deploy
+
+Deploy VertexSaaS on Vercel with one click:
+
+```bash
+npm run build
+```
+
+## License
+
+MIT © VertexSaaS Team
